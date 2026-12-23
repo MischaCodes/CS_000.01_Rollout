@@ -18,6 +18,7 @@ Die Projekte liegen als Geschwisterordner neben diesem Repo. Das Skript braucht 
 | SystemMonitor | CS_003.01 | |
 | FanMonitor | CS_003.02 | Verknüpfungen mit „Als Administrator ausführen“ |
 | WLANMonitor | CS_003.03 | |
+| BluetoothMonitor | CS_003.04 | |
 
 ## Was passiert
 

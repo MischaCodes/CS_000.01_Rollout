@@ -56,7 +56,8 @@ $AllApps = @(
     @{ Name = 'ClockNotes';     Project = 'CS_002.01_ClockNotes';     Admin = $false },
     @{ Name = 'SystemMonitor';  Project = 'CS_003.01_SystemMonitor';  Admin = $false },
     @{ Name = 'FanMonitor';     Project = 'CS_003.02_FanMonitor';     Admin = $true  },
-    @{ Name = 'WLANMonitor';    Project = 'CS_003.03_WLANMonitor';    Admin = $false }
+    @{ Name = 'WLANMonitor';    Project = 'CS_003.03_WLANMonitor';    Admin = $false },
+    @{ Name = 'BluetoothMonitor'; Project = 'CS_003.04_BluetoothMonitor'; Admin = $false }
 )
 
 function Get-Selection {
